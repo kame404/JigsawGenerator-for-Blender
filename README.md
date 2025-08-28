@@ -9,7 +9,7 @@ Blenderでジグソーパズルのピースを生成するためのアドオン�
 1.  3Dビューポートで `N` キーを押してサイドバーを表示します。
 2.  `Jigsaw` という名前のタブが追加されているので、それをクリックします。
 3.  表示されたパネルで、好みのパラメータに設定します。
-4.  `Auto Update` が有効の場合、パラメータを変更すると即座にプレビューが更新されます。無効の場合は `Generate` ボタンを押すと生成されます。
+4.  `Auto Update` が有効の場合、パラメータを変更するとプレビューが更新されます。無効の場合は `Generate` ボタンを押すと生成されます。
 
 ![アドオンのUIパネルのスクリーンショット](ui_panel.png)
 
@@ -17,7 +17,7 @@ Blenderでジグソーパズルのピースを生成するためのアドオン�
 
 ## インストール方法
 
-1.  このリポジトリの **Releasesページ** から、最新版の `JigsawGenerator.zip` をダウンロードします。
+1.  このリポジトリの [**Releasesページ**](https://github.com/kame404/JigsawGenerator-for-Blender/releases/) から、最新版の `JigsawGenerator.zip` をダウンロードします。
 2.  Blenderを開き、`編集` > `プリファレンス` > `アドオン` > `インストール...` からダウンロードしたzipファイルを選択します。
 3.  インストールされた「JigsawGenerator」にチェックを入れて有効化します。
 
@@ -49,8 +49,9 @@ Blenderでジグソーパズルのピースを生成するためのアドオン�
 *   **GitHub Repository:** [Draradech/jigsaw](https://github.com/Draradech/jigsaw)
 *   **Live Demo:** [Jigsaw puzzle generator](https://draradech.github.io/jigsaw/index.html)
 
-Draradech氏は、この素晴らしいアルゴリズムを実質的にパブリックドメイン（CC0）として公開しています。氏の寛大な貢献に深く感謝します。
+Draradech氏は、このアルゴリズムをパブリックドメイン（CC0）として公開しています。氏の寛大な貢献に深く感謝します。
 
 ## ライセンス
+
 
 このアドオンのソースコードは [MITライセンス](LICENSE) とします。
